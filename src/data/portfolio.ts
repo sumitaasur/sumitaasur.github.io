@@ -49,14 +49,14 @@ const skill = (name: string, icon: string, description: string, category: SkillC
 export const portfolio = {
   name: "Sumit Pramanik",
   shortName: "SUMIT",
-  primaryTitle: "FULL STACK ENGINEER",
-  title: "Full Stack Engineer (Node.js, React.js) | AI / GenAI Application Development",
-  secondaryTitle: "Node.js • React.js • React Native • Next.js • MongoDB • AI / GenAI",
+  primaryTitle: "SENIOR FULL STACK ENGINEER",
+  title: "Senior Full Stack Engineer | MERN | React Native | Next.js | AI / GenAI | Forward Deployed Engineering",
+  secondaryTitle: "MERN Stack • React Native • Next.js • TypeScript • AI / GenAI • Forward Deployed",
   experienceYears: "8+",
   experienceLabel: "8+ Years",
   location: "Jaipur, India",
   coordinates: "26.9124° N, 75.7873° E",
-  availabilityStatus: "Available for Full Stack & AI Engagements",
+  availabilityStatus: "Available for Senior Full Stack, AI & Forward Deployed Roles",
   availabilityBadge: "AVAILABLE FOR WORK",
   phone: "+91-9587130971",
   email: "sumit.pramanick@hotmail.com",
@@ -64,16 +64,16 @@ export const portfolio = {
   githubUrl: "https://github.com/sumitaasur",
 
   heroIntro:
-    "I engineer production-grade web, mobile and backend applications using Node.js, React.js, React Native, Next.js and MongoDB. Designing RESTful APIs, high-concurrency systems and AI-powered interfaces with measurable impact.",
+    "I engineer production-grade web, mobile and backend applications using the MERN stack, React Native, Next.js and TypeScript. Delivering scalable systems, client-facing technical solutions and AI/GenAI integrations with 8+ years of experience.",
 
   summary:
-    "Full Stack Engineer with 8+ years of experience building production-grade web, mobile and backend applications with Node.js, React.js, React Native, Next.js and MongoDB. Strong in RESTful API design, third-party and AI-service integration (Firebase, Twilio, Agora, payment gateways), and end-to-end delivery of 17+ applications across fintech, healthcare, fitness, logistics, education and e-commerce for clients in the US, Europe, UAE, Australia and India. Daily user of AI-assisted development tools (Claude, GitHub Copilot, Cursor, ChatGPT, Codex), now focused on GenAI application development: integrating LLM APIs, building RAG-based features and AI-powered interfaces on a Node.js and React stack, while expanding into Python and FastAPI.",
+    "Senior Full Stack Engineer with 8+ years of experience building scalable web, mobile and backend applications using the MERN stack, React Native, Next.js and TypeScript. Delivered 17+ production applications across healthcare, fintech, fitness, logistics, education and e-commerce for clients in the US, Europe, UAE, Australia and India, owning requirements, architecture, REST API design, third-party and payment integrations (Firebase, Twilio, Agora), AWS-based deployment and CI/CD, and App Store / Google Play releases. Well suited to Forward Deployed Engineer and solutions-engineering roles: experienced in client-facing technical discovery, translating business requirements into production solutions, enterprise integrations, and end-to-end delivery. Expanded into AI/GenAI application development: LLM API integration (Claude, OpenAI, Gemini), prompt engineering, RAG-based features and AI-powered interfaces on Node.js, React and Python/FastAPI.",
 
   valueStatement:
     "Bridging robust Node.js backend systems, reactive frontend interfaces, cross-platform mobile runtimes and GenAI integrations with production-tested scalability.",
 
   metaDescription:
-    "Full Stack Engineer with 8+ years of experience building scalable web, mobile and backend applications using Node.js, React.js, React Native, Next.js and MongoDB. Focused on AI/GenAI application development.",
+    "Senior Full Stack Engineer with 8+ years of experience building scalable web, mobile and backend applications using MERN, React Native, Next.js, TypeScript, and AI/GenAI.",
 
   // Hero Right Statistics (Matching WAIL reference composition)
   heroStats: [

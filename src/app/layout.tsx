@@ -39,11 +39,11 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://sumitaasur.github.i
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Sumit Pramanik | Full Stack Engineer – Node.js, React.js & AI",
+    default: "Sumit Pramanik | Senior Full Stack Engineer – MERN, React Native, Next.js & AI",
     template: "%s | Sumit Pramanik",
   },
   description:
-    "Explore the portfolio of Sumit Pramanik, a Full Stack Engineer with 8+ years of experience building scalable web and mobile applications using Node.js, React.js, Next.js, React Native and AI/GenAI technologies.",
+    "Explore the portfolio of Sumit Pramanik, a Senior Full Stack Engineer with 8+ years of experience building scalable web and mobile applications using MERN, React Native, Next.js, TypeScript, and AI/GenAI technologies.",
   applicationName: "Sumit Pramanik Portfolio",
   publisher: "Sumit Pramanik",
   authors: [{ name: "Sumit Pramanik", url: siteUrl }],
@@ -72,6 +72,7 @@ export const metadata: Metadata = {
     "AI / GenAI Application Development",
     "RAG Architecture",
     "LLM API Integration",
+    "Forward Deployed Engineer",
   ],
   alternates: {
     canonical: siteUrl,
@@ -79,9 +80,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Sumit Pramanik | Full Stack Engineer – Node.js, React.js & AI",
+    title: "Sumit Pramanik | Senior Full Stack Engineer – MERN, React Native, Next.js & AI",
     description:
-      "Explore the portfolio of Sumit Pramanik, a Full Stack Engineer with 8+ years of experience building scalable web and mobile applications using Node.js, React.js, Next.js, React Native and AI/GenAI technologies.",
+      "Explore the portfolio of Sumit Pramanik, a Senior Full Stack Engineer with 8+ years of experience building scalable web and mobile applications using MERN, React Native, Next.js, TypeScript, and AI/GenAI technologies.",
     siteName: "Sumit Pramanik Portfolio",
     locale: "en_US",
     images: [
@@ -89,15 +90,15 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Sumit Pramanik | Full Stack Engineer – Node.js, React.js & AI",
+        alt: "Sumit Pramanik | Senior Full Stack Engineer – MERN, React Native, Next.js & AI",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sumit Pramanik | Full Stack Engineer – Node.js, React.js & AI",
+    title: "Sumit Pramanik | Senior Full Stack Engineer – MERN, React Native, Next.js & AI",
     description:
-      "Explore the portfolio of Sumit Pramanik, a Full Stack Engineer with 8+ years of experience building scalable web and mobile applications using Node.js, React.js, Next.js, React Native and AI/GenAI technologies.",
+      "Explore the portfolio of Sumit Pramanik, a Senior Full Stack Engineer with 8+ years of experience building scalable web and mobile applications using MERN, React Native, Next.js, TypeScript, and AI/GenAI technologies.",
     images: ["/opengraph-image"],
     creator: "@sumitaasur",
   },
@@ -139,9 +140,9 @@ export default function RootLayout({
     alternateName: ["Sumit", "sumitaasur"],
     url: siteUrl,
     image: `${siteUrl}/images/sumit-portrait.png`,
-    jobTitle: "Full Stack Engineer",
+    jobTitle: "Senior Full Stack Engineer",
     description:
-      "Explore the portfolio of Sumit Pramanik, a Full Stack Engineer with 8+ years of experience building scalable web and mobile applications using Node.js, React.js, Next.js, React Native and AI/GenAI technologies.",
+      "Explore the portfolio of Sumit Pramanik, a Senior Full Stack Engineer with 8+ years of experience building scalable web and mobile applications using MERN, React Native, Next.js, TypeScript, and AI/GenAI technologies.",
     email: portfolio.email,
     telephone: portfolio.phone,
     address: {

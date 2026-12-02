@@ -28,7 +28,7 @@ export default function HeroIntro() {
 
       {/* 2. Bold Identity */}
       <h1 className="display" data-type="">
-        <span className="sr-only">Sumit Pramanik – Full Stack Engineer</span>
+        <span className="sr-only">Sumit Pramanik – Senior Full Stack Engineer</span>
         <AnimatedText
           text={portfolio.shortName}
           charClassName="hero-identity-ch"
@@ -41,21 +41,21 @@ export default function HeroIntro() {
       {/* 3. Primary Title and Technology Stack */}
       <div className="hero-role" data-type="">
         <AnimatedText
-          text="FULL STACK ENGINEER"
+          text="SENIOR FULL STACK ENGINEER"
           charClassName="hero-role-ch"
           as="span"
           dataAttribute=""
         />
         <span className="hero-role-sub">
-          NODE.JS &amp; REACT.JS · AI / GENAI
+          MERN · REACT NATIVE · NEXT.JS · AI / GENAI · FORWARD DEPLOYED
         </span>
       </div>
 
       {/* 4. Professional Introduction Description */}
       <p className="hero-description" data-reveal="">
-        I engineer production-grade web, mobile and backend applications using Node.js, React.js, React Native, Next.js and MongoDB.
+        I engineer production-grade web, mobile and backend applications using the MERN stack, React Native, Next.js and TypeScript.
         <br />
-        Building scalable systems, reliable APIs and intelligent digital experiences with 8+ years of engineering experience.
+        Building scalable systems, client-facing technical solutions and AI/GenAI applications with 8+ years of engineering experience.
       </p>
 
       {/* 5. Primary Action Link */}
